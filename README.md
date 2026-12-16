@@ -1,1 +1,2 @@
 # kiznesesi
+Kız Neşesi blogu
